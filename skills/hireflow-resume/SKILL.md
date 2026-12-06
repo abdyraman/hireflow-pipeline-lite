@@ -9,7 +9,7 @@ description: >
   tailors the master resume to each posting using only documented facts, saves each as a
   Google Doc, and links it in the tracker.
 metadata:
-  version: "2.4.0"
+  version: "2.4.1"
 ---
 
 # HireFlow Pipeline Lite resume tailoring

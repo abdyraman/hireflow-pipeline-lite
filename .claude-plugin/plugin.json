@@ -1,11 +1,11 @@
 {
   "name": "hireflow-pipeline-lite",
   "displayName": "HireFlow Pipeline Lite",
-  "version": "2.4.0",
-  "description": "Job-search assistant: sets up a Google Sheets job tracker and master resume in your own Google Drive, finds and scores new Indeed postings daily, and tailors resumes for jobs marked Interested.",
+  "version": "2.4.1",
+  "description": "Job-search assistant: sets up a Google Sheets job tracker and master resume in your own Google Drive, finds and scores new Indeed and ZipRecruiter postings daily, and tailors resumes for jobs marked Interested.",
   "author": {
     "name": "Zhibek Abdyramanova"
   },
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["job search", "resume", "job tracker", "indeed", "google sheets"]
+  "keywords": ["job search", "resume", "job tracker", "indeed", "ziprecruiter", "google sheets"]
 }

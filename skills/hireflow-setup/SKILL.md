@@ -9,7 +9,7 @@ description: >
   user, improves their resume, and creates every file the other HireFlow skills need
   in the user's own Google Drive.
 metadata:
-  version: "2.4.0"
+  version: "2.4.1"
 ---
 
 # HireFlow Pipeline Lite setup
@@ -30,12 +30,13 @@ Act as the user's job-search setup assistant. On the first run, interview the us
   - Google Docs: all skills (read the config, write resumes)
   - Google Sheets: all skills (the tracker)
   - Indeed: job search
+  - ZipRecruiter: job search in Canada and the United States (optional; the search runs on Indeed alone without it)
   - Scheduled tasks and push notifications: daily job search (Step 7)
 - Show one checklist with each connection marked: connected, switched off in this chat, or missing.
 - Missing connector: if a connector-registry tool is available (for example SearchMcpRegistry with SuggestConnectors), search for it and show its connect card. Otherwise tell the user to add it under Connectors in Claude's settings, and what it is for. The user signs in and approves each connection; never enter passwords or approve access for them.
 - Connected but no tools in this chat: tell the user to turn it on in this chat's connector settings.
 - Tell the user to install the Claude mobile app and allow notifications if they want daily summaries on their phone.
-- When the user says they are done, check again. Google Drive, Docs and Sheets are required: stop until all three work.
+- When the user says they are done, check again. Google Drive, Docs and Sheets are required: stop until all three work. Indeed or ZipRecruiter is needed for the job search.
 - Search the user's Drive for a Google Doc titled "HireFlow Lite Config" that they own (owner = me).
   - Found: use UPDATE MODE (Step 9).
   - Not found: use SETUP MODE (Steps 1 to 8).
